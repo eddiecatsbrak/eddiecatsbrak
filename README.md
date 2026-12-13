@@ -1,7 +1,7 @@
 <p align="center">  16y/o </p>
 <p align="center">  I don't interact first </p>
 <p align="center">  I'm painfully socially awkward </p>
-<p align="center">  look at my straw page and sigh my ata </p>
+<p align="center">  look at my straw page and sign my ata </p>
 <!--
 **eddiecatsbrak/eddiecatsbrak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
