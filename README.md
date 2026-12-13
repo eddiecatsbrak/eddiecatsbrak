@@ -1,9 +1,8 @@
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmx4bDNyZTUweWlyOWFtcWc4NXVqazZzdTEzY2I5cTM3c210ZXc1eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1esYrpHIu8rDfCJsrl/giphy.gif"/><img width="480" height="267" alt="image"/>
-
 <p align="center">
   16y/o
   I don't interact first
   I'm painfully socially awkward
+  look at my straw page and sigh my ata
 </p>
 
 <!--
