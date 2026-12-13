@@ -1,6 +1,6 @@
 <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmx4bDNyZTUweWlyOWFtcWc4NXVqazZzdTEzY2I5cTM3c210ZXc1eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1esYrpHIu8rDfCJsrl/giphy.gif"/><img width="480" height="267" alt="image" src="https://github.com/user-attachments/assets/6f04448c-d248-4078-992d-65faf4f814de" />
 
-16y/0
+<p align="center" 16y/0>
 I don't interact first
 I'm painfully socially awkward
 
